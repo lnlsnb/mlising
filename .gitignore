@@ -1,0 +1,10 @@
+# arquivos criados ao rodar o caderno e os programas (os dados do artigo, em dados/, vão para o repositório)
+dados_ising.npz
+figuras_caderno/
+resultados/
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+*.nbi
+*.nbc
+.DS_Store

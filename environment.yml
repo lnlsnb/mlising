@@ -1,0 +1,18 @@
+# Ambiente do projeto:
+#   mamba env create -f environment.yml
+#   mamba activate mlising
+# O PyTorch vem do conda-forge. Para forçar a versão CPU numa máquina com placa NVIDIA, troque
+# "pytorch" por "pytorch=*=cpu*". As versões exatas usadas no artigo estão em environment-lock.yml.
+name: mlising
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - numpy
+  - scipy
+  - numba
+  - matplotlib
+  - scikit-learn
+  - pytorch
+  - ipykernel
+  - pip

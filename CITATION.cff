@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "Se usar este material, por favor cite-o como abaixo. / If you use this material, please cite it as below."
+title: "mlising: o que uma rede neural realmente aprende sobre o modelo de Ising"
+type: software
+version: "2.0"
+doi: 10.5281/zenodo.25600637
+date-released: 2026-12-24
+license: CC-BY-NC-4.0
+repository-code: "https://github.com/lnlsnb/mlising"
+url: "https://lnlsnb.github.io/mlising/"
+authors:
+  - family-names: Brito
+    given-names: Lenilson Torres
+    affiliation: "Universidade Estadual do Piauí (UESPI)"
+    orcid: "https://orcid.org/0009-0006-3890-0495"
+keywords:
+  - modelo de Ising
+  - aprendizado de máquina
+  - redes neurais
+  - Monte Carlo
+  - transições de fase
+  - ensino de física
+abstract: >-
+  Código completo, dados e figuras do artigo, e um caderno didático executável no Google Colab. O material gera
+  configurações do modelo de Ising 2D por Monte Carlo e mostra o que PCA, regressão logística e redes neurais aprendem delas: simetria Z2, fator de estrutura,
+  memorização, a CNN que mede a energia, escala de tamanho finito, o papel do expoente beta = 1/8 e o vazamento de dados por autocorrelação.

@@ -1,0 +1,9 @@
+# Para rodar o caderno no seu computador (no Google Colab já vem tudo instalado).
+# Instale com:  pip install -r requirements.txt
+numpy
+scipy
+numba
+scikit-learn
+torch
+matplotlib
+jupyterlab
